@@ -2,7 +2,7 @@
 
 La web de mi estudio de desarrollo web, en seis idiomas. Muestra los planes con sus precios y deja probar otros proyectos sin salir de la página.
 
-**[ceibostudio.online](https://ceibostudio.online)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/ceibostudio.web/)**
+**[ceibostudio.online](https://ceibostudio.online)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/ceibo_studioweb/)**
 
 <a href="https://ceibostudio.online"><img src="docs/portada.webp" width="100%" alt="Ceibo Studio en la compu y en el celular"></a>
 
