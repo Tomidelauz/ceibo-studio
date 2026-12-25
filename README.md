@@ -13,7 +13,7 @@ La web de mi estudio de desarrollo web, en seis idiomas. Muestra los planes con 
 - **Ejemplos que funcionan.** Se navegan ahí mismo, en versión compu y celular.
 - **Contacto por WhatsApp**, con el mensaje ya escrito según el plan elegido.
 
-<img src="docs/planes.webp" width="49%" alt="Página de planes y precios"> <img src="docs/ejemplos.webp" width="49%" alt="Página de ejemplos, con Nexa Educación abierta">
+<img src="docs/planes.webp" width="49%" alt="Página de planes y precios"> <img src="docs/ejemplos.webp" width="49%" alt="Página de ejemplos, con la web de barbería abierta">
 
 ## Sobre este repositorio
 
