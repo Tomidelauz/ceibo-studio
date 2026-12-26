@@ -18,3 +18,7 @@ La web de mi estudio de desarrollo web, en seis idiomas. Muestra los planes con 
 ## Sobre este repositorio
 
 Presenta el proyecto. El código no está publicado.
+
+---
+
+Hecho por **[Tomás de la Uz](https://tomasdelauz.vercel.app)**. Más proyectos en [mi perfil](https://github.com/Tomidelauz).
